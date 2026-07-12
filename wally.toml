@@ -1,0 +1,8 @@
+[package]
+name = "notpatchmade/buffer"
+description = "Simple compression and decompressing with buffers"
+version = "1.0.1"
+license = "MIT"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+exclude = ["rokit.toml", ".gitignore"]
