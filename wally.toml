@@ -5,4 +5,4 @@ version = "1.0.1"
 license = "MIT"
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
-exclude = ["rokit.toml"]
+exclude = ["rokit.toml", "README.md"]
